@@ -531,7 +531,6 @@ For an existing VGUI subtree, `ui.installGlobalScroll(root, opts)` can apply the
 
 | Symptom | What to check |
 | --- | --- |
-| `Error in user YAML` on GitHub | Do **not** begin README with a standalone `---` followed by Markdown. This README intentionally starts with a normal `#` heading. |
 | `attempt to index field 'UI' (a nil value)` | Use lowercase `libNyx.ui`. |
 | `attempt to call global 'RNDX' (a nil value)` | Assign `local rndx = libNyx.rndx`, then call `rndx().Liquid(...)`. |
 | Nothing appears | Run code on the **client**, within a 2D `Paint`/HUD drawing callback; call `:Draw()`; confirm the autorun loader ran and the addon directory is correct. |
