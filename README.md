@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/glass.gif" width="100%" alt="libNyx 2. A lock screen responds to the theme, brightness and notification controls.">
+  <img src="assets/glass.gif" width="100%" alt="libNyx 2. A glass switch, a brightness slider and a segmented control in motion.">
 </p>
 
 <h1 align="center">Liquid glass for Garry’s Mod</h1>
@@ -47,10 +47,10 @@ Check for an extra folder after extraction. The loader should be at `garrysmod/a
 | Open **Components**. Try a card, then click the arrow in its lower right corner. | Click the **sliders** icon. Change a setting and try the control again in the preview. | Click **Copy**. Paste the snippet into your client-side menu code and replace `parent` with your container panel. |
 
 <p align="center">
-  <img src="assets/settings.gif" width="100%" alt="The lens grows, rounds off and moves over two rows of colour as refraction and frost change.">
+  <img src="assets/settings.gif" width="100%" alt="The in-game Demo shows how size, corner radius, refraction and dispersion change a moving glass lens.">
 </p>
 
-Open **Demo** to work on the glass itself. Drag the lens across a colour boundary. Increase **Refraction** to bend the edge, then add **Frost** to soften it. Click **World** to try the same settings over the map.
+Open **Demo** and drag the lens across two colours. Turn up **Refraction** to bend the edge between them. Adjust **Dispersion** to see the colours separate along the rim, or add **Frost** to soften the view. Choose **World** to try the same settings over the map.
 
 > [!TIP]
 > **Components** copies a panel constructor. Run it once when you build the menu. **Demo** copies drawing code. Run it in a client drawing hook such as `HUDPaint` while the effect is visible.
@@ -58,12 +58,12 @@ Open **Demo** to work on the glass itself. Drag the lens across a colour boundar
 ## Components
 
 <p align="center">
-  <img src="assets/menus.gif" width="100%" alt="Bring your interface to life. A delivery selector, action menu and reminder popover open and respond to a selection.">
+  <img src="assets/menus.gif" width="100%" alt="Bring your interface to life. The Options dropdown, Remind me popover and Actions menu open side by side.">
 </p>
 
-| Choose a value | Run an action | Set a reminder |
+| Options | Remind me | Actions |
 | :--- | :--- | :--- |
-| **Select** keeps the chosen delivery speed visible after the list closes. | **Dropdown Menu** puts Rename, Duplicate, Share and Delete under a single button. | **Popover** gives a choice a little more context without leaving the current view. |
+| **Dropdown Menu** groups commands and their keyboard shortcuts under one button. | **Popover** explains what will happen before you choose a reminder time. | **Menu** keeps common actions close and marks Delete in red. |
 
 ### Component reference
 
@@ -85,12 +85,12 @@ Pass the triggering panel to `ui.dialog(anchor, options)`. For a colour wave, ca
 ## Working examples
 
 <p align="center">
-  <img src="assets/alarm.gif" width="100%" alt="Five more minutes. The repeat tabs and snooze stepper change, the time rolls from 07:30 to 07:35, and the handle travels to the end to stop the alarm.">
+  <img src="assets/alarm.gif" width="100%" alt="Rise and shine. A date reel scrolls behind a glass lens. Beside it, a handle slides across the track to stop the 07:30 alarm.">
 </p>
 
 ### Connect a switch to a confirmation slider
 
-The alarm animation combines tabs, a stepper, a switch and two actions. Try the stop gesture on its own with the example below. Save it as `lua/autorun/client/nyx_alarm.lua` in your addon, then run <kbd>nyx_alarm</kbd> in the client console.
+The date reel bends the numbers as they pass under the glass. The alarm handle picks up the orange glow of the Snooze button as you drag it. To try that gesture in a small Derma window, connect the slider to a switch. Save it as `lua/autorun/client/nyx_alarm.lua` in your addon, then run <kbd>nyx_alarm</kbd> in the client console.
 
 ```lua
 concommand.Add("nyx_alarm", function()
@@ -232,5 +232,5 @@ Message [Nyx Team on Telegram](https://t.me/nyxteam_gmod). Include the component
 
 <p align="center">
   <sub>MIT License. See LICENSE and LICENSE-LiquidGlass in the addon for copyright notices and terms.</sub><br>
-  <sub>The animations illustrate example layouts built around the controls. Open the in-game browser to try the live panels.</sub>
+  <sub>Footage from the libNyx 2 trailers. Run libnyx_liquid to try the controls in game.</sub>
 </p>
