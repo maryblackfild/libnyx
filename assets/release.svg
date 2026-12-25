@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="34" viewBox="0 0 516 34" fill="none">
+  <g stroke="#373a48" fill="#171923">
+    <rect x="1" y="1" width="132" height="32" rx="16"/>
+    <rect x="143" y="1" width="96" height="32" rx="16"/>
+    <rect x="249" y="1" width="151" height="32" rx="16"/>
+    <rect x="410" y="1" width="105" height="32" rx="16"/>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6">
+    <path d="M17 11h15v11H17zM21 25h7m-3.5-3v3" stroke="#61abff"/>
+    <path d="m163 12-5 5 5 5m8-10 5 5-5 5m-2-12-4 14" stroke="#aa9aff"/>
+    <path d="m265 14 8-4 8 4-8 4zM265 18l8 4 8-4m-16 4 8 4 8-4" stroke="#39d9af"/>
+    <path d="M425 11h8l7 7-7 7-8-8zM429 15h.2" stroke="#75b9ff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#f3f5ff">
+    <text x="41" y="22">Garry’s Mod</text>
+    <text x="184" y="22">GLua</text>
+    <text x="290" y="22">28 examples</text>
+    <text x="450" y="22">v2.0.0</text>
+  </g>
+</svg>
